@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a3afab8] - 2026-12-31 11:00:15 IST
+
+- **Progression**: `a95a8d8` --> `a3afab8`
+- **Old Commit Hash**: `a95a8d8`
+- **New Commit Hash**: `a3afab8`
+- **Timestamp (IST)**: `2026-12-31 11:00:15 IST`
+- **Commit Message**: `initial project setup`
+
+### Progression Summary
+Added the initial Windows keylogger session log file to the repository. Completed the baseline template audit and committed the untracked setup artifact. Established the initial project setup baseline on main.
+
+### Keylogger Report
+The latest keylogger log file (2026-12-31__10-19-04.log, 1124 bytes) was added in this commit. It records the initial session setup activity prior to the baseline commit.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
